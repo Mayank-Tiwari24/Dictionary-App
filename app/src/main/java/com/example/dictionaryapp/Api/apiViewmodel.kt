@@ -9,6 +9,7 @@ import kotlinx.coroutines.launch
 class apiViewmodel(
     private val repositry: Repositry = Repositry()
 ):ViewModel(){
+    //cooment
 
     val wordMeaning = MutableLiveData<List<DictionaryModelItem>>()
 
